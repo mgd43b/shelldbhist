@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/mgd43b/shelldbhist/compare/v1.0.6...v1.0.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* bundle SQLite so Linux release builds link ([#183](https://github.com/mgd43b/shelldbhist/issues/183)) ([8ae4724](https://github.com/mgd43b/shelldbhist/commit/8ae4724d3438c8b2e369012437ba469ab13b5215))
+
 ## [1.0.6](https://github.com/mgd43b/shelldbhist/compare/v1.0.5...v1.0.6) (2026-12-11)
 
 
