@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/mgd43b/shelldbhist/compare/v1.0.5...v1.0.6) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* release 1.0.6 ([#181](https://github.com/mgd43b/shelldbhist/issues/181)) ([1d3991b](https://github.com/mgd43b/shelldbhist/commit/1d3991b7da2ccfd9efc391dfca29a81115ec8312))
+
 ## [1.0.5](https://github.com/mgd43b/shelldbhist/compare/v1.0.4...v1.0.5) (2026-10-22)
 
 
