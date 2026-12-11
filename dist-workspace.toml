@@ -13,6 +13,9 @@ installers = []
 targets = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu"]
 # Allow dirty CI configuration files
 allow-dirty = ["ci"]
+# Build every release target on pull requests (nothing is published), so
+# release-only build failures show up before merge
+pr-run-mode = "upload"
 
 # GitHub no longer runs dist's default macos-14 image
 [dist.github-custom-runners]
